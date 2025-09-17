@@ -1,0 +1,2225 @@
+[
+  {
+    "name": "Jurong East",
+    "codes": [
+      "EW24",
+      "NS1"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      },
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Bukit Batok",
+    "codes": [
+      "NS2"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Bukit Gombak",
+    "codes": [
+      "NS3"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Choa Chu Kang",
+    "codes": [
+      "BP1",
+      "NS4"
+    ],
+    "lines": [
+      {
+        "code": "BPLRT",
+        "color": "#999999"
+      },
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Yew Tee",
+    "codes": [
+      "NS5"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Kranji",
+    "codes": [
+      "NS7"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Marsiling",
+    "codes": [
+      "NS8"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Woodlands",
+    "codes": [
+      "NS9",
+      "TE2"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      },
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Admiralty",
+    "codes": [
+      "NS10"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Sembawang",
+    "codes": [
+      "NS11"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Canberra",
+    "codes": [
+      "NS12"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Yishun",
+    "codes": [
+      "NS13"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Khatib",
+    "codes": [
+      "NS14"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Yio Chu Kang",
+    "codes": [
+      "NS15"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Ang Mo Kio",
+    "codes": [
+      "NS16"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Bishan",
+    "codes": [
+      "CC15",
+      "NS17"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      },
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Braddell",
+    "codes": [
+      "NS18"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Toa Payoh",
+    "codes": [
+      "NS19"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Novena",
+    "codes": [
+      "NS20"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Newton",
+    "codes": [
+      "DT11",
+      "NS21"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      },
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Orchard",
+    "codes": [
+      "NS22",
+      "TE14"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      },
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Somerset",
+    "codes": [
+      "NS23"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Dhoby Ghaut",
+    "codes": [
+      "CC1",
+      "NE6",
+      "NS24"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      },
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      },
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "City Hall",
+    "codes": [
+      "EW13",
+      "NS25"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      },
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Raffles Place",
+    "codes": [
+      "EW14",
+      "NS26"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      },
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Marina Bay",
+    "codes": [
+      "NS27",
+      "TE20"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      },
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Marina South Pier",
+    "codes": [
+      "NS28"
+    ],
+    "lines": [
+      {
+        "code": "NSL",
+        "color": "#D42E12"
+      }
+    ]
+  },
+  {
+    "name": "Pasir Ris",
+    "codes": [
+      "EW1"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Tampines",
+    "codes": [
+      "DT32",
+      "EW2"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      },
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Simei",
+    "codes": [
+      "EW3"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Tanah Merah",
+    "codes": [
+      "EW4"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Bedok",
+    "codes": [
+      "EW5"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Kembangan",
+    "codes": [
+      "EW6"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Eunos",
+    "codes": [
+      "EW7"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Paya Lebar",
+    "codes": [
+      "CC9",
+      "EW8"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      },
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Aljunied",
+    "codes": [
+      "EW9"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Kallang",
+    "codes": [
+      "EW10"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Lavender",
+    "codes": [
+      "EW11"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Bugis",
+    "codes": [
+      "DT14",
+      "EW12"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      },
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Tanjong Pagar",
+    "codes": [
+      "EW15"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Outram Park",
+    "codes": [
+      "EW16",
+      "NE3",
+      "TE17"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      },
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      },
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Tiong Bahru",
+    "codes": [
+      "EW17"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Redhill",
+    "codes": [
+      "EW18"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Queenstown",
+    "codes": [
+      "EW19"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Commonwealth",
+    "codes": [
+      "EW20"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Buona Vista",
+    "codes": [
+      "CC22",
+      "EW21"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      },
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Dover",
+    "codes": [
+      "EW22"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Clementi",
+    "codes": [
+      "EW23"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Chinese Garden",
+    "codes": [
+      "EW25"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Lakeside",
+    "codes": [
+      "EW26"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Boon Lay",
+    "codes": [
+      "EW27"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Pioneer",
+    "codes": [
+      "EW28"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Joo Koon",
+    "codes": [
+      "EW29"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Gul Circle",
+    "codes": [
+      "EW30"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Tuas Crescent",
+    "codes": [
+      "EW31"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Tuas West Road",
+    "codes": [
+      "EW32"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "Tuas Link",
+    "codes": [
+      "EW33"
+    ],
+    "lines": [
+      {
+        "code": "EWL",
+        "color": "#00B140"
+      }
+    ]
+  },
+  {
+    "name": "HarbourFront",
+    "codes": [
+      "CC29",
+      "NE1"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      },
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      }
+    ]
+  },
+  {
+    "name": "Chinatown",
+    "codes": [
+      "DT19",
+      "NE4"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      },
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      }
+    ]
+  },
+  {
+    "name": "Clarke Quay",
+    "codes": [
+      "NE5"
+    ],
+    "lines": [
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      }
+    ]
+  },
+  {
+    "name": "Little India",
+    "codes": [
+      "DT12",
+      "NE7"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      },
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      }
+    ]
+  },
+  {
+    "name": "Farrer Park",
+    "codes": [
+      "NE8"
+    ],
+    "lines": [
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      }
+    ]
+  },
+  {
+    "name": "Boon Keng",
+    "codes": [
+      "NE9"
+    ],
+    "lines": [
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      }
+    ]
+  },
+  {
+    "name": "Potong Pasir",
+    "codes": [
+      "NE10"
+    ],
+    "lines": [
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      }
+    ]
+  },
+  {
+    "name": "Woodleigh",
+    "codes": [
+      "NE11"
+    ],
+    "lines": [
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      }
+    ]
+  },
+  {
+    "name": "Serangoon",
+    "codes": [
+      "CC13",
+      "NE12"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      },
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      }
+    ]
+  },
+  {
+    "name": "Kovan",
+    "codes": [
+      "NE13"
+    ],
+    "lines": [
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      }
+    ]
+  },
+  {
+    "name": "Hougang",
+    "codes": [
+      "NE14"
+    ],
+    "lines": [
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      }
+    ]
+  },
+  {
+    "name": "Buangkok",
+    "codes": [
+      "NE15"
+    ],
+    "lines": [
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      }
+    ]
+  },
+  {
+    "name": "Sengkang",
+    "codes": [
+      "NE16"
+    ],
+    "lines": [
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      }
+    ]
+  },
+  {
+    "name": "Punggol",
+    "codes": [
+      "NE17"
+    ],
+    "lines": [
+      {
+        "code": "NEL",
+        "color": "#9900AA"
+      }
+    ]
+  },
+  {
+    "name": "Bras Basah",
+    "codes": [
+      "CC2"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Esplanade",
+    "codes": [
+      "CC3"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Promenade",
+    "codes": [
+      "CC4",
+      "DT15"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      },
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Nicoll Highway",
+    "codes": [
+      "CC5"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Stadium",
+    "codes": [
+      "CC6"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Mountbatten",
+    "codes": [
+      "CC7"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Dakota",
+    "codes": [
+      "CC8"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "MacPherson",
+    "codes": [
+      "CC10",
+      "DT26"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      },
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Tai Seng",
+    "codes": [
+      "CC11"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Bartley",
+    "codes": [
+      "CC12"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Lorong Chuan",
+    "codes": [
+      "CC14"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Marymount",
+    "codes": [
+      "CC16"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Caldecott",
+    "codes": [
+      "CC17",
+      "TE9"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      },
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Botanic Gardens",
+    "codes": [
+      "CC19",
+      "DT9"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      },
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Farrer Road",
+    "codes": [
+      "CC20"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Holland Village",
+    "codes": [
+      "CC21"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "one-north",
+    "codes": [
+      "CC23"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Kent Ridge",
+    "codes": [
+      "CC24"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Haw Par Villa",
+    "codes": [
+      "CC25"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Pasir Panjang",
+    "codes": [
+      "CC26"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Labrador Park",
+    "codes": [
+      "CC27"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Telok Blangah",
+    "codes": [
+      "CC28"
+    ],
+    "lines": [
+      {
+        "code": "CCL",
+        "color": "#FA9E0D"
+      }
+    ]
+  },
+  {
+    "name": "Bukit Panjang",
+    "codes": [
+      "BP6",
+      "DT1"
+    ],
+    "lines": [
+      {
+        "code": "BPLRT",
+        "color": "#999999"
+      },
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Cashew",
+    "codes": [
+      "DT2"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Hillview",
+    "codes": [
+      "DT3"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Beauty World",
+    "codes": [
+      "DT5"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "King Albert Park",
+    "codes": [
+      "DT6"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Sixth Avenue",
+    "codes": [
+      "DT7"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Tan Kah Kee",
+    "codes": [
+      "DT8"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Stevens",
+    "codes": [
+      "DT10",
+      "TE11"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      },
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Rochor",
+    "codes": [
+      "DT13"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Bayfront",
+    "codes": [
+      "DT16"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Downtown",
+    "codes": [
+      "DT17"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Telok Ayer",
+    "codes": [
+      "DT18"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Fort Canning",
+    "codes": [
+      "DT20"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Bencoolen",
+    "codes": [
+      "DT21"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Jalan Besar",
+    "codes": [
+      "DT22"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Bendemeer",
+    "codes": [
+      "DT23"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Geylang Bahru",
+    "codes": [
+      "DT24"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Mattar",
+    "codes": [
+      "DT25"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Ubi",
+    "codes": [
+      "DT27"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Kaki Bukit",
+    "codes": [
+      "DT28"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Bedok North",
+    "codes": [
+      "DT29"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Bedok Reservoir",
+    "codes": [
+      "DT30"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Tampines West",
+    "codes": [
+      "DT31"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Tampines East",
+    "codes": [
+      "DT33"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Upper Changi",
+    "codes": [
+      "DT34"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Expo",
+    "codes": [
+      "DT35"
+    ],
+    "lines": [
+      {
+        "code": "DTL",
+        "color": "#005EC4"
+      }
+    ]
+  },
+  {
+    "name": "Woodlands North",
+    "codes": [
+      "TE1"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Woodlands South",
+    "codes": [
+      "TE3"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Springleaf",
+    "codes": [
+      "TE4"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Lentor",
+    "codes": [
+      "TE5"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Mayflower",
+    "codes": [
+      "TE6"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Bright Hill",
+    "codes": [
+      "TE7"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Upper Thomson",
+    "codes": [
+      "TE8"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Mount Pleasant",
+    "codes": [
+      "TE10"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Napier",
+    "codes": [
+      "TE12"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Orchard Boulevard",
+    "codes": [
+      "TE13"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Great World",
+    "codes": [
+      "TE15"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Havelock",
+    "codes": [
+      "TE16"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Maxwell",
+    "codes": [
+      "TE18"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Shenton Way",
+    "codes": [
+      "TE19"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Marina South",
+    "codes": [
+      "TE21"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "Gardens by the Bay",
+    "codes": [
+      "TE22"
+    ],
+    "lines": [
+      {
+        "code": "TEL",
+        "color": "#964B00"
+      }
+    ]
+  },
+  {
+    "name": "South View",
+    "codes": [
+      "BP2"
+    ],
+    "lines": [
+      {
+        "code": "BPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Keat Hong",
+    "codes": [
+      "BP3"
+    ],
+    "lines": [
+      {
+        "code": "BPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Teck Whye",
+    "codes": [
+      "BP4"
+    ],
+    "lines": [
+      {
+        "code": "BPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Phoenix",
+    "codes": [
+      "BP5"
+    ],
+    "lines": [
+      {
+        "code": "BPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Petir",
+    "codes": [
+      "BP7"
+    ],
+    "lines": [
+      {
+        "code": "BPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Pending",
+    "codes": [
+      "BP8"
+    ],
+    "lines": [
+      {
+        "code": "BPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Bangkit",
+    "codes": [
+      "BP9"
+    ],
+    "lines": [
+      {
+        "code": "BPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Fajar",
+    "codes": [
+      "BP10"
+    ],
+    "lines": [
+      {
+        "code": "BPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Segar",
+    "codes": [
+      "BP11"
+    ],
+    "lines": [
+      {
+        "code": "BPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Jelapang",
+    "codes": [
+      "BP12"
+    ],
+    "lines": [
+      {
+        "code": "BPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Senja",
+    "codes": [
+      "BP13"
+    ],
+    "lines": [
+      {
+        "code": "BPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Ten Mile Junction",
+    "codes": [
+      "BP14"
+    ],
+    "lines": [
+      {
+        "code": "BPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Compassvale",
+    "codes": [
+      "SE1"
+    ],
+    "lines": [
+      {
+        "code": "SPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Rumbia",
+    "codes": [
+      "SE2"
+    ],
+    "lines": [
+      {
+        "code": "SPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Bakau",
+    "codes": [
+      "SE3"
+    ],
+    "lines": [
+      {
+        "code": "SPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Kangkar",
+    "codes": [
+      "SE4"
+    ],
+    "lines": [
+      {
+        "code": "SPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Ranggung",
+    "codes": [
+      "SE5"
+    ],
+    "lines": [
+      {
+        "code": "SPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Cheng Lim",
+    "codes": [
+      "SW1"
+    ],
+    "lines": [
+      {
+        "code": "SPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Farmway",
+    "codes": [
+      "SW2"
+    ],
+    "lines": [
+      {
+        "code": "SPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Kupang",
+    "codes": [
+      "SW3"
+    ],
+    "lines": [
+      {
+        "code": "SPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Thanggam",
+    "codes": [
+      "SW4"
+    ],
+    "lines": [
+      {
+        "code": "SPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Fernvale",
+    "codes": [
+      "SW5"
+    ],
+    "lines": [
+      {
+        "code": "SPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Layar",
+    "codes": [
+      "SW6"
+    ],
+    "lines": [
+      {
+        "code": "SPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Tongkang",
+    "codes": [
+      "SW7"
+    ],
+    "lines": [
+      {
+        "code": "SPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Renjong",
+    "codes": [
+      "SW8"
+    ],
+    "lines": [
+      {
+        "code": "SPLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Cove",
+    "codes": [
+      "PE1"
+    ],
+    "lines": [
+      {
+        "code": "PGLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Meridian",
+    "codes": [
+      "PE2"
+    ],
+    "lines": [
+      {
+        "code": "PGLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Coral Edge",
+    "codes": [
+      "PE3"
+    ],
+    "lines": [
+      {
+        "code": "PGLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Riviera",
+    "codes": [
+      "PE4"
+    ],
+    "lines": [
+      {
+        "code": "PGLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Kadaloor",
+    "codes": [
+      "PE5"
+    ],
+    "lines": [
+      {
+        "code": "PGLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Oasis",
+    "codes": [
+      "PE6"
+    ],
+    "lines": [
+      {
+        "code": "PGLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Damai",
+    "codes": [
+      "PE7"
+    ],
+    "lines": [
+      {
+        "code": "PGLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Sam Kee",
+    "codes": [
+      "PW1"
+    ],
+    "lines": [
+      {
+        "code": "PGLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Teck Lee",
+    "codes": [
+      "PW2"
+    ],
+    "lines": [
+      {
+        "code": "PGLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Punggol Point",
+    "codes": [
+      "PW3"
+    ],
+    "lines": [
+      {
+        "code": "PGLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Samudera",
+    "codes": [
+      "PW4"
+    ],
+    "lines": [
+      {
+        "code": "PGLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Nibong",
+    "codes": [
+      "PW5"
+    ],
+    "lines": [
+      {
+        "code": "PGLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Sumang",
+    "codes": [
+      "PW6"
+    ],
+    "lines": [
+      {
+        "code": "PGLRT",
+        "color": "#999999"
+      }
+    ]
+  },
+  {
+    "name": "Soo Teck",
+    "codes": [
+      "PW7"
+    ],
+    "lines": [
+      {
+        "code": "PGLRT",
+        "color": "#999999"
+      }
+    ]
+  }
+]

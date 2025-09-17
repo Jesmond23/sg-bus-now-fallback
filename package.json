@@ -1,0 +1,105 @@
+{
+  "license": "0BSD",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "jest --watchAll=false",
+    "test:ci": "jest --coverage"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "setupFiles": [
+      "<rootDir>/jest.globals.js"
+    ],
+    "setupFilesAfterEnv": [
+      "<rootDir>/jest.setup.js"
+    ],
+    "transformIgnorePatterns": [
+      "node_modules[\\\\/](?!(?:@?react-native|react-native-.*|@react-navigation[\\\\/].*|expo-location|expo-modules-core|expo(?:nent)?|@expo(?:nent)?[\\\\/].*|@unimodules[\\\\/].*|unimodules|react-native-modal|react-native-autocomplete-input|react-native-gesture-handler|react-native-reanimated|react-native-safe-area-context|react-native-screens|@react-native[\\\\/]js-polyfills)[\\\\/])"
+    ],
+    "moduleNameMapper": {
+      "^react-native$": "react-native-web",
+      "^expo$": "<rootDir>/test-mocks/expo.js",
+      "^expo-notifications$": "<rootDir>/test-mocks/expo-notifications.js",
+      "^lottie-react-native$": "<rootDir>/test-mocks/lottie-react-native.js",
+      "^@expo/vector-icons$": "<rootDir>/test-mocks/expo-vector-icons.js",
+      "^expo-av$": "<rootDir>/test-mocks/expo-av.js",
+      "^expo-constants$": "<rootDir>/test-mocks/expo-constants.js",
+      "^expo-haptics$": "<rootDir>/test-mocks/expo-haptics.js",
+      "^react-native-safe-area-context$": "<rootDir>/test-mocks/react-native-safe-area-context.js",
+      "^react-native-maps$": "<rootDir>/test-mocks/react-native-maps.js",
+      "\\.(png|jpg|jpeg|gif|svg)$": "<rootDir>/test-mocks/fileMock.js",
+      "\\.(mp4|m4v|mov|avi)$": "<rootDir>/test-mocks/fileMock.js",
+      "\\.(mp3|wav|m4a|aac|ogg)$": "<rootDir>/test-mocks/fileMock.js",
+      "\\.(ttf|otf|woff|woff2)$": "<rootDir>/test-mocks/fileMock.js"
+    },
+    "testMatch": [
+      "**/__tests__/**/*.(js|jsx|ts|tsx)",
+      "**/*.(test|spec).(js|jsx|ts|tsx)"
+    ],
+    "moduleFileExtensions": [
+      "js",
+      "jsx",
+      "json",
+      "ts",
+      "tsx"
+    ],
+    "collectCoverageFrom": [
+      "**/*.{js,jsx,ts,tsx}",
+      "!**/*.d.ts",
+      "!**/node_modules/**",
+      "!**/.expo/**",
+      "!**/coverage/**"
+    ]
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^14.1.0",
+    "@react-native-picker/picker": "2.11.1",
+    "@react-navigation/bottom-tabs": "*",
+    "@react-navigation/native": "*",
+    "@react-navigation/stack": "*",
+    "expo": "~53.0.22",
+    "expo-av": "~15.1.7",
+    "expo-background-fetch": "~13.1.6",
+    "expo-constants": "~17.1.7",
+    "expo-device": "~7.1.4",
+    "expo-haptics": "~14.1.4",
+    "expo-location": "~18.1.6",
+    "expo-maps": "~0.11.0",
+    "expo-notifications": "~0.31.4",
+    "expo-status-bar": "~2.2.3",
+    "expo-task-manager": "~13.1.6",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "react-native": "0.79.5",
+    "react-native-autocomplete-input": "*",
+    "react-native-gesture-handler": "~2.24.0",
+    "react-native-maps": "1.20.1",
+    "react-native-modal": "*",
+    "react-native-paper": "4.9.2",
+    "react-native-reanimated": "~3.17.4",
+    "react-native-safe-area-context": "5.4.0",
+    "react-native-screens": "~4.11.1",
+    "react-native-vector-icons": "*",
+    "react-native-webview": "13.13.5",
+    "undefined": "\\",
+    "expo-font": "~13.3.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@react-native-async-storage/async-storage": "~2.1.2",
+    "@testing-library/jest-native": "^5.4.3",
+    "@testing-library/react-native": "^13.3.1",
+    "babel-jest": "^29.7.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "jest-expo": "~53.0.10",
+    "jest-fetch-mock": "^3.0.3",
+    "react-native-web": "^0.20.0",
+    "react-test-renderer": "^19.0.0"
+  },
+  "private": true
+}

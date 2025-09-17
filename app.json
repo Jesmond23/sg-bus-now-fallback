@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "android": {
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyA-kmoZzTtcrAIMYXZwNTbviKIPZJ6714E"
+        }
+      }
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
+
+
